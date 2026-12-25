@@ -375,7 +375,6 @@ async function sendToAdmin(text){
   const body = new URLSearchParams({text});
   if(!url){
     if(!TELEGRAM_TOKEN.includes(':')) throw new Error('not configured');
-    url = `(https://corsproxy.org/)https://api.telegram.org/bot${TELEGRAM_TOKEN}/sendMessage`;
     body.set('chat_id', TELEGRAM_CHAT_ID);
   }
   const telegramUrl = `https://api.telegram.org/bot${TELEGRAM_TOKEN}/sendMessage`;
